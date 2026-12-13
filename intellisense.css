@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.alix {
+    background-image: url(Hero.png);
+    background-size: cover;
+    border-radius: 10px;
+}
+@font-face {
+    font-family:"f";
+    src: url(Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf);
+}
+@font-face {
+    font-family:"b";
+    src: url(BarlowSemiCondensed-Regular.ttf);
+}
